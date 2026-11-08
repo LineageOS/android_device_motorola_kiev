@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "585961a4_610c932b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 23878
+      },
+      "writtenOn": "2026-11-08T07:27:31Z",
+      "side": 1,
+      "message": "While it\u0027s right to follow the platform, only OEM app gives access to the Super Resolutions so vote to keep until that\u0027s not the case.",
+      "revId": "fd794a0ea6b21efc8da240a6dbc49235481ebd81",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
